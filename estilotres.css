@@ -1,0 +1,39 @@
+body{
+    background-color: #0000CD;
+}
+p{
+    color: yellow;
+    font-size: 20px;
+}
+
+h1{
+    color: yellow;
+}
+h2{
+    color: yellow;
+}
+
+h3{
+color: yellow;
+
+}
+
+a:link{ 
+    color: white;
+}
+a:visited{
+    color: yellow;
+}
+
+img{
+width: 280px;
+
+}
+
+a:link{ 
+    color: white;
+    font-size: 20px;
+}
+a:visited{
+    color: yellow;
+}
